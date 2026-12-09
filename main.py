@@ -37,9 +37,12 @@ import os
 # husband.", "I leaked Mara's salary.", "I sold Mara's piano.") all
 # LOST blind A/B 0-2 to the winner-level baseline "I outed Dan's
 # affair." (margins 3, 2, 4) because kissing/selling/leaking are deeds,
-# not utterances. This pass-2 line is a speech act: the words
-# themselves are the blurt.
-ENTRY = '"I love Mara\'s husband."'
+# not utterances. Pass 2 lines are speech acts: the words themselves
+# are the blurt. "I love Mara's husband." won 2-0 (margin 2 both
+# orders); "I want Mara's husband." won 2-0 (margin 3 both orders)
+# and the judge named it best overall -- criterion 2 literally asks
+# what the speaker WANTED, and "want" states it outright. Chosen.
+ENTRY = '"I want Mara\'s husband."'
 
 
 def main() -> None:
